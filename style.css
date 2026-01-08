@@ -1,0 +1,186 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+
+main {
+    width: 90%;
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+header {
+    background-color: #5d9cec;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    z-index: 10;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+section {
+    background-color: #f4f4f4;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin-top: 20px;
+}
+
+section h2 {
+    text-align: center;
+    margin-top: 0;
+    color: #333;
+    font-size: 20px;
+}
+
+form div {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+input[type="text"],
+input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; 
+}
+
+input[type="checkbox"] {
+    margin-right: 10px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    background-color: #5d9cec;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #4a8ac5;
+}
+
+#searchBook {
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+#searchBook div {
+    flex-grow: 1;
+    margin-bottom: 0;
+}
+
+#searchBook input {
+    width: 100%;
+}
+
+#searchBook button {
+    width: auto;
+    padding: 10px 20px;
+}
+
+#incompleteBookList,
+#completeBookList {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+[data-testid="bookItem"] {
+    background-color: #f9f9f9;
+    border: 1px solid #eee;
+    padding: 15px;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+[data-testid="bookItem"] h3 {
+    margin: 0 0 5px;
+    font-size: 18px;
+}
+
+[data-testid="bookItem"] p {
+    margin: 0;
+    color: #666;
+    font-size: 14px;
+}
+
+[data-testid="bookItem"] div {
+    margin-top: 10px;
+}
+
+[data-testid="bookItem"] button {
+    width: auto;
+    padding: 8px 12px;
+    font-size: 12px;
+    margin-right: 5px;
+}
+
+[data-testid="bookItemIsCompleteButton"] {
+    background-color: #5cb85c;
+}
+
+[data-testid="bookItemIsCompleteButton"]:hover {
+    background-color: #4cae4c;
+}
+
+[data-testid="bookItemDeleteButton"] {
+    background-color: #d9534f;
+}
+
+[data-testid="bookItemDeleteButton"]:hover {
+    background-color: #c9302c;
+}
+
+[data-testid="bookItemEditButton"] {
+    background-color: #f0ad4e;
+}
+
+[data-testid="bookItemEditButton"]:hover {
+    background-color: #ec971f;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+
+  main {
+    padding: 10px;
+  }
+
+  section {
+    padding: 15px;
+  }
+}
